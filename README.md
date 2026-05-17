@@ -2,6 +2,8 @@
 
 OrbitAI is a high-performance, visual, and highly interactive **Browser Automation Agent MVP** designed to carry out complex multi-step web tasks autonomously. It uses a **Python/FastAPI** backend that orchestrates **Playwright** browser actions guided by **Groq LLM** intelligence, and communicates in real-time with a gorgeous **Vite-React** frontend using **WebSockets**.
 
+![OrbitAI Live Dashboard Preview](Screenshot.jpeg)
+
 ---
 
 ## 🚀 Key Features
